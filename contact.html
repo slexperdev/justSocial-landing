@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JustSocial · Contact Us</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      window.tailwind = window.tailwind || {};
+      window.tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0CCC83",
+            },
+            fontFamily: {
+              sans: ["Montserrat", "sans-serif"],
+            },
+            boxShadow: {
+              glow: "0 18px 70px -15px rgba(12, 204, 131, 0.45)",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Montserrat", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-100">
+    <header class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-primary/20 via-primary/5 to-transparent"></div>
+      <div class="relative mx-auto flex max-w-5xl flex-col gap-6 px-6 py-16 md:px-10 md:py-24">
+        <a href="./privacy-policy.html" class="ml-auto inline-flex items-center gap-2 rounded-full border border-primary/40 px-4 py-2 text-xs font-medium text-primary/80 transition hover:border-primary hover:text-primary">
+          Privacy Policy
+          <span aria-hidden="true">→</span>
+        </a>
+        <div class="space-y-6">
+          <div class="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
+            JustSocial
+          </div>
+          <h1 class="text-4xl font-semibold tracking-tight text-white md:text-5xl lg:text-6xl">
+            Let’s build your social circle
+          </h1>
+          <p class="max-w-3xl text-base text-slate-300 md:text-lg">
+            Reach out to the JustSocial team to learn more about the mobile app, partnership opportunities, or customer support. We’ll get back within 24 hours.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-slate-400">
+            <div class="inline-flex items-center gap-3 rounded-full bg-white/5 px-4 py-2">
+              <span class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/15 text-primary">💬</span>
+              Real humans, fast responses
+            </div>
+            <div class="inline-flex items-center gap-3 rounded-full bg-white/5 px-4 py-2">
+              <span class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/15 text-primary">⚡</span>
+              Product updates & support
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-5xl px-6 pb-16 md:px-10 md:pb-24">
+      <section class="mx-auto max-w-3xl rounded-3xl bg-white/5 p-10 shadow-glow backdrop-blur">
+        <h2 class="text-2xl font-semibold text-white">Send us a message</h2>
+        <p class="mt-3 text-sm text-slate-300">
+          Share your questions or feedback. We’ll email you with next steps.
+        </p>
+
+        <form class="mt-8 space-y-6">
+          <div>
+            <label class="mb-2 block text-sm font-semibold text-white" for="name">Full name</label>
+            <input
+              id="name"
+              type="text"
+              placeholder="Jane Doe"
+              class="w-full rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40"
+            />
+          </div>
+
+          <div>
+            <label class="mb-2 block text-sm font-semibold text-white" for="email">Email address</label>
+            <input
+              id="email"
+              type="email"
+              placeholder="you@email.com"
+              class="w-full rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40"
+            />
+          </div>
+
+          <div>
+            <label class="mb-2 block text-sm font-semibold text-white" for="topic">Topic</label>
+            <select
+              id="topic"
+              class="w-full appearance-none rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-white focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40"
+            >
+              <option class="bg-slate-900 text-slate-300" value="">Select a topic</option>
+              <option class="bg-slate-900 text-slate-300" value="support">Customer Support</option>
+              <option class="bg-slate-900 text-slate-300" value="partnerships">Partnerships</option>
+              <option class="bg-slate-900 text-slate-300" value="press">Press & Media</option>
+              <option class="bg-slate-900 text-slate-300" value="feedback">Product Feedback</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="mb-2 block text-sm font-semibold text-white" for="message">Message</label>
+            <textarea
+              id="message"
+              rows="5"
+              placeholder="How can we help?"
+              class="w-full rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-primary px-6 py-3 text-sm font-semibold text-slate-950 shadow-glow transition hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+          >
+            Send message
+            <span aria-hidden="true">↗</span>
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-slate-950">
+      <div class="mx-auto flex max-w-5xl flex-col gap-6 px-6 py-10 text-sm text-slate-400 md:flex-row md:items-center md:justify-between md:px-10">
+        <p class="font-medium text-slate-300">© <span class="text-primary">JustSocial</span> 2025. All rights reserved.</p>
+        <nav class="flex items-center gap-6">
+          <a class="transition hover:text-primary" href="./privacy-policy.html">Privacy Policy</a>
+          <a class="transition hover:text-primary" href="./contact.html">Contact Us</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
+
